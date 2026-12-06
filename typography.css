@@ -1,0 +1,233 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,600&family=EB+Garamond:wght@500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+
+/* =====================================================
+   BACK’EM — GLOBAL DESIGN TOKENS & TYPOGRAPHY SYSTEM
+   Inspired by modern electric-cobalt athletic editorial
+===================================================== */
+
+:root {
+    --font-heading: 'Plus Jakarta Sans', 'Space Grotesk', Arial, sans-serif;
+    --font-body: 'Manrope', Arial, sans-serif;
+    --font-mono: 'Space Grotesk', monospace;
+    --font-serif: 'Instrument Serif', Georgia, serif;
+    --font-brand: 'Plus Jakarta Sans', Arial, Helvetica, sans-serif;
+
+    /* Color Palette */
+    --bg-canvas: #F4F5F7;
+    --bg-surface: #FFFFFF;
+    --bg-surface-alt: #ECEEF2;
+    --bg-obsidian: #0B0D12;
+    --bg-obsidian-soft: #131620;
+
+    --cobalt: #0044FF;
+    --cobalt-bright: #1A5CFF;
+    --cobalt-mid: #00299E;
+    --cobalt-deep: #001452;
+    --cobalt-tint: rgba(0, 68, 255, 0.08);
+    --cobalt-gradient: linear-gradient(145deg, #0D52FF 0%, #002B9E 52%, #001247 100%);
+    --cobalt-gradient-soft: linear-gradient(135deg, #1255FF 0%, #002380 100%);
+
+    --ink: #0B0D12;
+    --ink-secondary: #4B5260;
+    --ink-muted: #7A818E;
+    --ink-on-dark: #FFFFFF;
+    --ink-on-dark-muted: rgba(255, 255, 255, 0.65);
+
+    --border-subtle: #E2E5EB;
+    --border-dark: rgba(255, 255, 255, 0.14);
+
+    /* Radii & Shadows */
+    --radius-sm: 12px;
+    --radius-md: 18px;
+    --radius-lg: 24px;
+    --radius-xl: 30px;
+    --radius-pill: 999px;
+
+    --shadow-sm: 0 2px 10px rgba(11, 13, 18, 0.04);
+    --shadow-md: 0 12px 32px rgba(11, 13, 18, 0.07);
+    --shadow-lg: 0 24px 56px rgba(0, 26, 98, 0.16);
+    --shadow-cobalt: 0 18px 44px rgba(0, 68, 255, 0.25);
+
+    /* Motion */
+    --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* GLOBAL BASE */
+
+html {
+    scroll-behavior: smooth;
+    background: var(--bg-canvas);
+}
+
+html body {
+    font-family: var(--font-body) !important;
+    font-weight: 500;
+    color: var(--ink);
+    background: var(--bg-canvas);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+}
+
+/* HEADINGS */
+
+body h1,
+body h2,
+body h3,
+body h4,
+body h5,
+body h6 {
+    font-family: var(--font-heading) !important;
+    font-style: normal !important;
+    font-weight: 600 !important;
+    letter-spacing: -0.038em !important;
+    line-height: 1.06;
+}
+
+/* TWO-TONE HEADLINE ACCENT */
+
+.tone-muted {
+    color: var(--ink-muted);
+}
+
+.tone-italic {
+    font-family: var(--font-serif) !important;
+    font-style: italic !important;
+    font-weight: 400 !important;
+    letter-spacing: -0.01em !important;
+}
+
+/* BODY CONTENT */
+
+body p,
+body li,
+body input,
+body select,
+body textarea,
+body label {
+    font-family: var(--font-body) !important;
+    letter-spacing: 0.005em !important;
+}
+
+body p {
+    font-weight: 500;
+    line-height: 1.72;
+}
+
+/* BUTTONS */
+
+body button,
+body .btn,
+body .button,
+body input[type="submit"] {
+    font-family: var(--font-body) !important;
+    font-weight: 700 !important;
+    font-style: normal !important;
+    letter-spacing: 0.01em !important;
+}
+
+/* NAVIGATION */
+
+body nav a,
+body header a {
+    font-family: var(--font-body) !important;
+    font-weight: 600;
+    letter-spacing: 0;
+}
+
+/* BRAND LOGO */
+
+body .logo,
+body .brand,
+body .brand-logo,
+body .wordmark,
+body .bm-brand,
+body .bm-card-logo {
+    font-family: var(--font-brand) !important;
+    font-style: italic !important;
+    font-weight: 800 !important;
+    letter-spacing: -0.055em !important;
+}
+
+body header .logo,
+body header nav .logo {
+    font-family: var(--font-brand) !important;
+    font-size: clamp(26px, 2.6vw, 34px) !important;
+    font-weight: 900 !important;
+    font-style: italic !important;
+    letter-spacing: -0.055em !important;
+    line-height: 1 !important;
+    text-transform: uppercase;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+/* MAIN SECTION HEADINGS */
+
+body .zp-title,
+body .bu-title,
+body .bc-title,
+body .bv-title,
+body .bgx-title,
+body .bj-title,
+body .bm-title {
+    font-family: var(--font-heading) !important;
+    font-size: clamp(36px, 4.8vw, 68px) !important;
+    font-weight: 600 !important;
+    font-style: normal !important;
+    letter-spacing: -0.04em !important;
+    line-height: 1.04 !important;
+}
+
+body .zp-subtitle,
+body .bu-subtitle,
+body .bc-subtitle,
+body .bv-subtitle,
+body .bgx-subtitle,
+body .bj-subtitle {
+    font-family: var(--font-heading) !important;
+    font-size: clamp(20px, 2.6vw, 32px) !important;
+    font-style: normal !important;
+    font-weight: 600 !important;
+    letter-spacing: -0.03em !important;
+    line-height: 1.15 !important;
+}
+
+@media (max-width: 600px) {
+    body .zp-title,
+    body .bu-title,
+    body .bc-title,
+    body .bv-title,
+    body .bgx-title,
+    body .bj-title,
+    body .bm-title {
+        font-size: clamp(30px, 8.5vw, 44px) !important;
+        line-height: 1.06 !important;
+    }
+
+    body .zp-subtitle,
+    body .bu-subtitle,
+    body .bc-subtitle,
+    body .bv-subtitle,
+    body .bgx-subtitle,
+    body .bj-subtitle {
+        font-size: clamp(18px, 5vw, 24px) !important;
+    }
+}
+
+/* =====================================================
+   "ATHLETE / ATHLETES" — SIGNATURE SERIF ACCENT
+   Matches the hero tagline ("real athletes").
+   Words are wrapped automatically by athlete-font.js
+===================================================== */
+
+.athlete-word,
+.hero-tagline em {
+    display: inline !important;   /* stops block-level "span" rules from pushing the full stop onto its own line */
+    font-family: var(--font-serif) !important;
+    font-style: italic !important;
+    font-weight: 400 !important;
+    font-size: 1.15em;
+    letter-spacing: -0.01em !important;
+    line-height: 1;
+}

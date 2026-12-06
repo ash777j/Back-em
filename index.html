@@ -1,0 +1,805 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>BACK’EM — For the Athlete in You</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="typography.css">
+    <!-- GSAP Core & ScrollTrigger (for scroll animations) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script>
+        gsap.registerPlugin(ScrollTrigger);
+    </script>
+    <script defer src="scroll-animations.js"></script>
+<script defer src="script.js"></script>
+<script defer src="athletes.js"></script>
+<script defer src="unseen.js"></script>
+<script defer src="voices-membership.js"></script>
+<script defer src="membership.js"></script>
+<script defer src="footer.js"></script>
+<script defer src="athlete-font.js"></script>
+
+    </head>
+
+
+<body>
+
+
+    <!-- ANNOUNCEMENT BAR -->
+
+    <div class="announcement announcement-rotating">
+
+        <button type="button"
+                id="announcement-prev"
+                aria-label="Previous message">
+            ‹
+        </button>
+
+        <span id="announcement-text">
+            BUILT ON BELIEF. UNITED BY SPORT.
+        </span>
+
+        <button type="button"
+                id="announcement-next"
+                aria-label="Next message">
+            ›
+        </button>
+
+        <button type="button"
+                id="announcement-pause"
+                aria-label="Pause announcements">
+            Ⅱ
+        </button>
+
+    </div>
+
+
+    <!-- HEADER -->
+
+    <header>
+
+        <nav class="new-nav" aria-label="Main navigation">
+
+            <div class="nav-center">
+
+                <a href="#vision">Our Story</a>
+
+                <a href="#founding">Founding 20</a>
+
+                <a href="#join">Membership</a>
+
+            </div>
+
+            <a class="logo" href="#home">
+                BACK’EM
+            </a>
+
+            <div class="nav-right">
+
+                <a class="button" href="#join">
+                    Join Us ↗
+                </a>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+
+        <!-- HERO SECTION -->
+
+        <div class="hero-shell">
+
+            <section class="hero" id="home">
+
+                <p class="tag">
+                    FOR THE ATHLETE<br>
+                    IN YOU.
+                </p>
+
+                <h1>BACK’EM</h1>
+
+                <img class="hero-athlete"
+                     src="athlete.png"
+                     alt="Running athlete in black sportswear">
+
+                <p class="hero-tagline">
+                    The movement built for<br>
+                    real <em>athletes</em>
+                </p>
+
+            </section>
+
+        </div>
+
+
+        <!-- BRAND MARQUEE -->
+
+        <div class="brand-marquee" aria-hidden="true">
+            <div class="marquee-track">
+                <span>BUILT ON BELIEF • UNITED BY SPORT • FOR THE ATHLETE IN YOU • FOUNDING 20 • EVERY LEVEL •</span>
+                <span>BUILT ON BELIEF • UNITED BY SPORT • FOR THE ATHLETE IN YOU • FOUNDING 20 • EVERY LEVEL •</span>
+            </div>
+        </div>
+
+
+        <!-- PHOTOGRAPHIC NAVIGATION PANELS -->
+
+        <div class="photo-navigation-wrap">
+
+            <section class="photo-navigation">
+
+
+                <!-- FOUNDING 20 -->
+
+                <a class="photo-card" href="#founding">
+
+                    <img src="founding-20.jpg"
+                         onerror="this.onerror=null;this.src='founding.png';"
+                         alt="Illustrative portrait of athletes">
+
+                    <span class="photo-arrow">↗</span>
+
+                    <div class="photo-content">
+
+                        <small>01 / THE PEOPLE</small>
+
+                        <h3>The Founding 20.</h3>
+
+                        <p>
+                            Twenty journeys.
+                            One shared beginning.
+                        </p>
+
+                        <span class="photo-link">
+                            Discover the Founding 20
+                        </span>
+
+                    </div>
+
+                </a>
+
+
+                <!-- OUR COMMUNITY -->
+
+                <a class="photo-card" href="#voices">
+
+                    <img src="community2.jpg"
+                         alt="Illustrative group of runners training together">
+
+                    <span class="photo-arrow">↗</span>
+
+                    <div class="photo-content">
+
+                        <small>03 / THE MOVEMENT</small>
+
+                        <h3>Our Community.</h3>
+
+                        <p>
+                            Different sports.
+                            A shared sense of belonging.
+                        </p>
+
+                        <span class="photo-link">
+                            Find Your People
+                        </span>
+
+                    </div>
+
+                </a>
+
+            </section>
+
+            <p class="photo-disclaimer">
+                Illustrative campaign imagery — AI-generated.
+            </p>
+
+        </div>
+
+
+        <!-- OUR STORY — BRAND MANIFESTO -->
+
+        <section class="brand-manifesto" id="vision">
+
+            <div class="manifesto-split">
+
+                <div class="manifesto-visual">
+
+                    <img src="running.jpg"
+                         alt="Athletes training together in India">
+
+                    <div class="manifesto-badge">
+                        <strong>Built Around Athletes</strong>
+                        <span>BACK’EM · India</span>
+                    </div>
+
+                </div>
+
+                <div class="manifesto-body">
+
+                    <div>
+
+                        <p class="eyebrow">01 / OUR PURPOSE</p>
+
+                        <h2 class="manifesto-heading">
+                            We don't just believe in sport,
+                            <span>we believe in the athlete behind every early morning, setback, and small victory.</span>
+                        </h2>
+
+                    </div>
+
+                    <div class="manifesto-pillars">
+
+                        <div class="manifesto-pillar">
+                            <span class="manifesto-pillar-num">01</span>
+                            <div>
+                                <h3>Athletes first, always</h3>
+                                <p>BACK’EM exists for the people behind the performance—across every sport, every level, and every journey.</p>
+                            </div>
+                        </div>
+
+                        <div class="manifesto-pillar">
+                            <span class="manifesto-pillar-num">02</span>
+                            <div>
+                                <h3>Unseen effort, seen</h3>
+                                <p>We are not here to define what makes you an athlete. We are here to stand behind the athlete in you.</p>
+                            </div>
+                        </div>
+
+                        <div class="manifesto-pillar">
+                            <span class="manifesto-pillar-num">03</span>
+                            <div>
+                                <h3>Belonging before buying</h3>
+                                <p>Our community is our foundation. You don't need to buy anything to belong here.</p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="manifesto-actions">
+
+                        <a class="button" href="#join">
+                            Be Part of the Movement ↗
+                        </a>
+
+                        <span class="manifesto-meta">BUILT AROUND ATHLETES · INDIA</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOUNDING 20 -->
+
+        <section class="founding" id="founding">
+
+            <div class="split">
+
+                <div>
+
+                    <p class="eyebrow">
+
+                        02 / WHERE IT ALL BEGINS
+
+                    </p>
+
+                    <h2>
+
+                        THE<br>
+
+                        FOUNDING 20.
+
+                    </h2>
+
+                </div>
+
+                <div>
+
+                    <p>
+
+                        Twenty athletes from across India.
+                        Different journeys. One shared vision.
+
+                    </p>
+
+                    <p>
+
+                        We are personally approaching twenty
+                        athletes to help shape a community
+                        that listens, celebrates and supports.
+
+                        Their experiences will guide what
+                        we create, including any future products.
+
+                    </p>
+
+                    <p class="muted">
+
+                        An invitation-led initiative.
+                        Athlete introductions will follow
+                        as participation is confirmed.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="numbers"
+                 aria-label="Twenty planned founding athlete places">
+            </div>
+
+            <p class="eyebrow">
+
+                20 PLANNED PLACES / ONE SHARED PURPOSE
+
+            </p>
+
+        </section>
+
+
+        <!-- THE UNSEEN ATHLETE -->
+
+        <section class="editorial" id="unseen">
+
+            <h2>The Unseen Athlete</h2>
+
+            <p>
+
+                Not every story makes the headlines.
+
+                We want to celebrate athletes who show up,
+                start again and keep going.
+
+            </p>
+
+            <p>
+
+                Our first athlete stories will appear here
+                once interviews and consent are confirmed.
+
+            </p>
+
+        </section>
+
+
+<!-- VOICES OF ATHLETES -->
+
+        <section class="editorial" id="voices">
+
+            <h2>Voices of Athletes</h2>
+
+            <p class="intro">
+
+                The conversations that matter
+                beyond the scoreboard.
+
+            </p>
+
+            <div class="rail-wrap">
+
+                <button class="rail-arrow prev"
+                        data-rail="voices-rail"
+                        data-dir="-1"
+                        aria-label="Previous questions">
+
+                    ‹
+
+                </button>
+
+                <div class="rail voices-rail" id="voices-rail">
+
+                    <article>
+
+                        <small>ATHLETE QUESTION / 01</small>
+
+                        <h3>Showing up</h3>
+
+                        <p>
+
+                            What keeps you going
+                            on difficult days?
+
+                        </p>
+
+                        <a href="#join">
+
+                            SHARE YOUR PERSPECTIVE ↗
+
+                        </a>
+
+                    </article>
+
+
+                    <article>
+
+                        <small>ATHLETE QUESTION / 02</small>
+
+                        <h3>Performance</h3>
+
+                        <p>
+
+                            What does progress mean to you?
+
+                        </p>
+
+                        <a href="#join">
+
+                            SHARE YOUR PERSPECTIVE ↗
+
+                        </a>
+
+                    </article>
+
+
+                    <article>
+
+                        <small>ATHLETE QUESTION / 03</small>
+
+                        <h3>Setbacks</h3>
+
+                        <p>
+
+                            What have setbacks taught you?
+
+                        </p>
+
+                        <a href="#join">
+
+                            SHARE YOUR PERSPECTIVE ↗
+
+                        </a>
+
+                    </article>
+
+
+                    <article>
+
+                        <small>ATHLETE QUESTION / 04</small>
+
+                        <h3>Everyday training</h3>
+
+                        <p>
+
+                            What would make your routine easier?
+
+                        </p>
+
+                        <a href="#join">
+
+                            SHARE YOUR PERSPECTIVE ↗
+
+                        </a>
+
+                    </article>
+
+                </div>
+
+                <button class="rail-arrow next"
+                        data-rail="voices-rail"
+                        data-dir="1"
+                        aria-label="Next questions">
+
+                    ›
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+
+
+
+        <!-- JOIN THE COMMUNITY -->
+
+        <section class="join split" id="join">
+
+            <div>
+
+                <p class="eyebrow">
+
+                    05 / YOUR NEXT MOVE
+
+                </p>
+
+                <h2>
+
+                    BE HERE FROM<br>
+
+                    THE BEGINNING.
+
+                </h2>
+
+                <p>
+
+                    Help us understand the athlete
+                    behind the sport.
+
+                </p>
+
+            </div>
+
+            <div>
+
+                <form id="registration">
+
+                    <label>
+
+                        Full name
+
+                        <input name="name"
+                               required
+                               autocomplete="name">
+
+                    </label>
+
+                    <label>
+
+                        Email address
+
+                        <input name="email"
+                               type="email"
+                               required
+                               autocomplete="email">
+
+                    </label>
+
+                    <label>
+
+                        City
+
+                        <input name="city" required>
+
+                    </label>
+
+                    <label>
+
+                        Primary sport
+
+                        <input name="sport" required>
+
+                    </label>
+
+                    <label>
+
+                        What would help you feel supported
+                        as an athlete? (optional)
+
+                        <textarea name="feedback"
+                                  rows="3"></textarea>
+
+                    </label>
+
+                    <label class="consent">
+
+                        <input type="checkbox" required>
+
+                        I agree to be contacted about
+                        BACK’EM community updates.
+
+                    </label>
+
+                    <button class="button" type="submit">
+
+                        REGISTER INTEREST ↗
+
+                    </button>
+
+                    <p id="status" role="status">
+
+                        Preview only — this form does not
+                        send or save your details.
+
+                    </p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="editorial-footer">
+
+        <div class="footer-grid">
+
+            <div>
+
+                <h3>EXPLORE</h3>
+
+                <a href="#vision">Our vision</a>
+
+                <a href="#founding">Founding 20</a>
+
+            </div>
+
+
+            <div>
+
+                <h3>COMMUNITY</h3>
+
+<a href="#voices">Voices of athletes</a>
+
+                <a href="#join">Join BACK’EM</a>
+
+            </div>
+
+
+            <div>
+
+                <h3>STAY IN THE LOOP</h3>
+
+                <p>
+
+                    Follow athlete stories
+                    and community updates.
+
+                </p>
+
+                <a class="button outline" href="#join">
+
+                    REGISTER INTEREST ↗
+
+                </a>
+
+            </div>
+
+
+            <div>
+
+                <h3>BACK’EM / INDIA</h3>
+
+                <p>For the athlete in you.</p>
+
+                <p>Every athlete. Every journey.</p>
+
+            </div>
+
+        </div>
+
+        <a class="logo" href="#home">
+
+            BACK’EM
+
+        </a>
+
+        <p>© BACK’EM / INDIA</p>
+
+    </footer>
+
+
+    <!-- ANNOUNCEMENT JAVASCRIPT -->
+
+    <script>
+
+        (() => {
+
+            const messages = [
+
+                "BUILT ON BELIEF. UNITED BY SPORT.",
+
+                "EVERY ATHLETE HAS A STORY.",
+
+                "YOUR JOURNEY DESERVES TO BE SEEN.",
+
+                "A COMMUNITY BEYOND COMPETITION."
+
+            ];
+
+            let index = 0;
+
+            let timer;
+
+            const label = document.getElementById(
+                "announcement-text"
+            );
+
+            const pause = document.getElementById(
+                "announcement-pause"
+            );
+
+            let paused = matchMedia(
+                "(prefers-reduced-motion: reduce)"
+            ).matches;
+
+
+            function show(step) {
+
+                index = (
+                    index + step + messages.length
+                ) % messages.length;
+
+                label.textContent = messages[index];
+
+            }
+
+
+            function schedule() {
+
+                clearInterval(timer);
+
+                if (!paused) {
+
+                    timer = setInterval(() => {
+
+                        show(1);
+
+                    }, 2000);
+
+                }
+
+                pause.textContent = paused ? "▶" : "Ⅱ";
+
+                pause.setAttribute(
+
+                    "aria-label",
+
+                    paused
+                        ? "Play announcements"
+                        : "Pause announcements"
+
+                );
+
+            }
+
+
+            document.getElementById(
+                "announcement-prev"
+            ).onclick = () => {
+
+                show(-1);
+
+                schedule();
+
+            };
+
+
+            document.getElementById(
+                "announcement-next"
+            ).onclick = () => {
+
+                show(1);
+
+                schedule();
+
+            };
+
+
+            pause.onclick = () => {
+
+                paused = !paused;
+
+                schedule();
+
+            };
+
+
+            schedule();
+
+        })();
+
+    </script>
+
+</body>
+
+</html>

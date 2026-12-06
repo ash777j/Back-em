@@ -1,0 +1,1 @@
+Open index.html with Live Server. Athlete Zone opens athlete-zone.html. Both pages share style.css. Home uses script.js; Athlete Zone uses zone.js. Saved data stays in localStorage on the same browser and origin (including port). Registration is demo only.
