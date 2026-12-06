@@ -898,9 +898,28 @@ header.is-scrolled {
     }
 
     .hero {
-        min-height: 540px;
-        height: 76vh;
+        min-height: 580px;
+        height: 80vh;              /* fallback */
+        height: 80svh;             /* stable height: ignores the address bar */
+        max-height: 760px;
         border-radius: 22px;
+    }
+
+    /* Bigger athlete on phones: wider than the frame so it fills it */
+    .hero .hero-athlete {
+        width: 118%;
+        max-width: none;
+        height: 60%;
+        left: -9%;
+        bottom: 20%;
+        object-fit: contain;
+        object-position: center bottom;
+        filter: drop-shadow(0 14px 22px rgba(0, 12, 48, 0.5));
+        will-change: transform;
+    }
+
+    .hero h1 {
+        will-change: transform;
     }
 
     .hero-meta-row,
@@ -909,7 +928,7 @@ header.is-scrolled {
     }
 
     .hero-tagline {
-        bottom: 18%;
+        bottom: 7%;
         width: 90%;
     }
 
@@ -930,6 +949,30 @@ header.is-scrolled {
 
     .brand-manifesto {
         padding: 64px 5%;
+    }
+}
+
+/* Phones: let the athlete fill the hero frame (bleeds slightly past the sides) */
+@media (max-width: 600px) {
+    .hero {
+        min-height: 560px;
+        height: 78vh;
+    }
+
+    .hero .hero-athlete {
+        justify-self: start;
+        left: -25%;
+        width: 150%;
+        max-width: none;
+        height: auto;
+        max-height: 80%;
+        bottom: 16%;
+        object-fit: contain;
+        object-position: center bottom;
+    }
+
+    .hero-tagline {
+        bottom: 6%;
     }
 }
 

@@ -33,6 +33,23 @@
 
     gsap.registerPlugin(ScrollTrigger);
 
+    // Phones: don't recalculate every trigger when the browser address bar
+    // shows/hides while scrolling (this is what causes jumps on mobile).
+    ScrollTrigger.config({ ignoreMobileResize: true });
+
+    // Touch devices / small screens get lighter animations
+    const IS_TOUCH = window.matchMedia(
+        "(hover: none), (max-width: 768px)"
+    ).matches;
+
+    // Animated blur filters are very heavy on phone GPUs, so they are
+    // switched off there (fade + slide still play). Desktop is unchanged.
+    const BLUR = px => IS_TOUCH ? "blur(0px)" : "blur(" + px + "px)";
+
+    // Scrub: on touch screens follow the finger exactly (no lag);
+    // on desktop keep the original smoothing.
+    const SCRUB = n => IS_TOUCH ? true : n;
+
 
     // -----------------------------------------------------
     // 2. ACCESSIBILITY
@@ -99,7 +116,7 @@
             {
                 autoAlpha: 0,
                 y: settings.y,
-                filter: "blur(5px)"
+                filter: BLUR(5)
             },
 
             {
@@ -323,7 +340,7 @@
 
                 end: "bottom 40%",
 
-                scrub: 1
+                scrub: SCRUB(1)
 
             }
 
@@ -341,7 +358,7 @@
                 {
                     opacity: 0,
                     y: 25,
-                    filter: "blur(5px)"
+                    filter: BLUR(5)
                 },
 
                 {
@@ -369,7 +386,7 @@
                     opacity: 0,
                     y: 65,
                     scale: 0.96,
-                    filter: "blur(8px)"
+                    filter: BLUR(8)
                 },
 
                 {
@@ -399,7 +416,7 @@
                 {
                     opacity: 0,
                     x: 45,
-                    filter: "blur(5px)"
+                    filter: BLUR(5)
                 },
 
                 {
@@ -1327,7 +1344,7 @@
                     const words = getAthleteWords();
                     if (words.length) {
                         gsap.fromTo(words,
-                            { filter: "blur(14px)", opacity: 0.2 },
+                            { filter: BLUR(14), opacity: 0.2 },
                             { filter: "blur(0px)", opacity: 1, duration: 1.1, ease: "power2.out",
                               onComplete: () => gsap.set(words, { clearProps: "filter,opacity" }) });
                     }
@@ -1445,7 +1462,7 @@
                         trigger: container,
                         start: "top 92%",
                         end: "bottom 15%",
-                        scrub: 0.75
+                        scrub: SCRUB(0.75)
                     }
                 }
             );
@@ -1566,7 +1583,7 @@
                     trigger: document.documentElement,
                     start: "top top",
                     end: "bottom bottom",
-                    scrub: 0.15
+                    scrub: SCRUB(0.15)
                 }
             });
         }
@@ -1615,7 +1632,7 @@
                         trigger: el,
                         start: "top 82%",
                         end: "bottom 42%",
-                        scrub: 0.5
+                        scrub: SCRUB(0.5)
                     }
                 }
             );
@@ -1638,7 +1655,7 @@
                         trigger: "#join",
                         start: "top 85%",
                         end: "bottom 25%",
-                        scrub: 0.6
+                        scrub: SCRUB(0.6)
                     }
                 }
             );
@@ -1669,14 +1686,14 @@
                     y: -50,
                     scale: 0.96,
                     ease: "none",
-                    scrollTrigger: { trigger: heroEl, start: "top top", end: "bottom top", scrub: 0.5 }
+                    scrollTrigger: { trigger: heroEl, start: "top top", end: "bottom top", scrub: SCRUB(0.5) }
                 });
             }
             if (heroImg) {
                 gsap.to(heroImg, {
                     y: 45,
                     ease: "none",
-                    scrollTrigger: { trigger: heroEl, start: "top top", end: "bottom top", scrub: 0.5 }
+                    scrollTrigger: { trigger: heroEl, start: "top top", end: "bottom top", scrub: SCRUB(0.5) }
                 });
             }
             if (heroCard) {
@@ -1684,7 +1701,7 @@
                     y: -36,
                     rotate: 2,
                     ease: "none",
-                    scrollTrigger: { trigger: heroEl, start: "top top", end: "bottom top", scrub: 0.6 }
+                    scrollTrigger: { trigger: heroEl, start: "top top", end: "bottom top", scrub: SCRUB(0.6) }
                 });
             }
         }
@@ -1694,7 +1711,7 @@
             gsap.to(track, {
                 xPercent: -10,
                 ease: "none",
-                scrollTrigger: { trigger: track, start: "top bottom", end: "bottom top", scrub: 0.8 }
+                scrollTrigger: { trigger: track, start: "top bottom", end: "bottom top", scrub: SCRUB(0.8) }
             });
         });
 
@@ -1707,7 +1724,7 @@
                     rotate: 0,
                     scale: 1,
                     ease: "none",
-                    scrollTrigger: { trigger: card, start: "top 92%", end: "top 45%", scrub: 0.6 }
+                    scrollTrigger: { trigger: card, start: "top 92%", end: "top 45%", scrub: SCRUB(0.6) }
                 }
             );
         });
@@ -1722,7 +1739,7 @@
                     y: 24,
                     scale: 1,
                     ease: "none",
-                    scrollTrigger: { trigger: "#vision .manifesto-visual", start: "top bottom", end: "bottom top", scrub: 0.6 }
+                    scrollTrigger: { trigger: "#vision .manifesto-visual", start: "top bottom", end: "bottom top", scrub: SCRUB(0.6) }
                 }
             );
         }
@@ -1738,7 +1755,7 @@
                     scale: 1.03,
                     y: -12,
                     ease: "none",
-                    scrollTrigger: { trigger: foundingBg, start: "top 90%", end: "bottom 30%", scrub: 0.6 }
+                    scrollTrigger: { trigger: foundingBg, start: "top 90%", end: "bottom 30%", scrub: SCRUB(0.6) }
                 }
             );
         }
@@ -1755,7 +1772,7 @@
                     rotate: 20,
                     scale: 1.04,
                     ease: "none",
-                    scrollTrigger: { trigger: "#zone", start: "top 85%", end: "bottom 20%", scrub: 0.7 }
+                    scrollTrigger: { trigger: "#zone", start: "top 85%", end: "bottom 20%", scrub: SCRUB(0.7) }
                 }
             );
         }
@@ -1770,7 +1787,7 @@
                     y: 25,
                     scale: 1,
                     ease: "none",
-                    scrollTrigger: { trigger: "#unseen .bu-hero", start: "top bottom", end: "bottom top", scrub: 0.6 }
+                    scrollTrigger: { trigger: "#unseen .bu-hero", start: "top bottom", end: "bottom top", scrub: SCRUB(0.6) }
                 }
             );
         }
@@ -1793,7 +1810,7 @@
                     rotate: 25,
                     scale: 1.06,
                     ease: "none",
-                    scrollTrigger: { trigger: "#gallery .bgx-unfiltered", start: "top 85%", end: "bottom 20%", scrub: 0.7 }
+                    scrollTrigger: { trigger: "#gallery .bgx-unfiltered", start: "top 85%", end: "bottom 20%", scrub: SCRUB(0.7) }
                 }
             );
         }
