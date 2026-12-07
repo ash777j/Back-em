@@ -554,6 +554,98 @@
             font-weight: 600;
         }
 
+
+        /* FOOTER LAYOUT: Policies on the left, Follow on the right,
+           Connect with us gets the free space in between */
+
+        .bf-grid {
+            grid-template-columns: 1fr 1fr 1.6fr auto !important;
+            column-gap: 48px !important;
+        }
+
+        .bf-grid > div:nth-child(2) {
+            justify-self: start;
+        }
+
+        .bf-grid > div:nth-child(3) {
+            justify-self: center;
+            text-align: left;
+        }
+
+        .bf-grid > div:last-child {
+            justify-self: end;
+            text-align: right;
+        }
+
+        .bf-grid > div:last-child .bf-socials {
+            justify-content: flex-end;
+            flex-wrap: nowrap;
+        }
+
+        @media (max-width: 1000px) {
+            .bf-grid {
+                grid-template-columns: 1fr 1fr !important;
+            }
+            .bf-grid > div:nth-child(3) {
+                justify-self: start;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .bf-grid {
+                grid-template-columns: auto minmax(0, 1fr) auto !important;
+                column-gap: 16px !important;
+            }
+            .bf-grid > div:nth-child(2) {
+                justify-self: start;
+                text-align: left;
+            }
+            .bf-grid > div:nth-child(3) {
+                justify-self: center;
+                text-align: center;
+                padding: 0 4px;
+            }
+            .bf-grid > div:last-child {
+                justify-self: end;
+                text-align: right;
+            }
+        }
+
+
+        /* CONTACT EMAIL: always one line, never broken */
+
+        #bf-contact,
+        .bf-footer #bf-contact {
+            white-space: nowrap !important;
+            word-break: keep-all !important;
+            overflow-wrap: normal !important;
+        }
+
+        @media (max-width: 600px) {
+            .bf-grid {
+                grid-template-columns: auto minmax(max-content, 1fr) auto !important;
+                column-gap: 10px !important;
+            }
+            #bf-contact {
+                font-size: 11px !important;
+                overflow-wrap: normal !important;
+                word-break: keep-all !important;
+            }
+        }
+
+        @media (max-width: 380px) {
+            #bf-contact {
+                font-size: 10px !important;
+            }
+            .bf-grid .bf-social {
+                width: 32px !important;
+                height: 32px !important;
+            }
+            .bf-grid .bf-socials {
+                gap: 4px !important;
+            }
+        }
+
     `;
 
     document.head.appendChild(style);

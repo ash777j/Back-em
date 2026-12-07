@@ -1343,11 +1343,6 @@
 
                 </div>
 
-                <div class="bu-step-detail" id="bu-step-detail">
-                    <strong>01 / DISCOVER — Open Community Nominations</strong>
-                    <span>Anyone can nominate a teammate, coach, or friend—no follower count or medal required.</span>
-                </div>
-
             </div>
 
 
