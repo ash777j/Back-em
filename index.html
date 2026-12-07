@@ -8,6 +8,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
     <title>BACK’EM — For the Athlete in You</title>
+<script>
+    /* Hide the header logo + hero wordmark from the very first paint.
+       script.js (deferred) takes over the animation; it removes this class
+       again if the logo-fly effect can't run. */
+    document.documentElement.classList.add('js-logo-fly');
+</script>
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="typography.css">
     <!-- GSAP Core & ScrollTrigger (for scroll animations) -->

@@ -33,6 +33,30 @@
     );
 
 
+    // Athlete 01 — photo added (fill in name, sport, city etc. when ready)
+    Object.assign(athletes[0], {
+        confirmed: true,
+        name: "GIRI",
+        image: "giri-athlete.jpeg",
+        sport: "Cricket",
+        city: "Srikakulam",
+        state: "Andhra Pradesh",
+        story:
+            "Giri is a passionate cricketer from Srikakulam, Andhra Pradesh, who has been pursuing his cricketing journey since 2021. With dedication, discipline, and a strong passion for the game, he has worked towards improving his skills and taking his cricket career to the next level.\n\n" +
+            "Throughout his journey, he has travelled across various cricket camps in Hyderabad and Andhra Pradesh, gaining valuable training experience, exposure, and opportunities to develop as a cricketer.",
+        achievements:
+            "• Represented at the Under-23 cricket level.\n" +
+            "• Represented at the Senior District cricket level.\n" +
+            "• Gained training experience through multiple cricket camps across Hyderabad and Andhra Pradesh.\n" +
+            "• Continuously developing his cricketing skills and competitive experience since 2021.",
+        shortTermGoals:
+            "With a strong commitment to hard work, consistency, and continuous improvement, Giri aims to progress through higher levels of competitive cricket.",
+        longTermGoals:
+            "Giri’s ultimate dream is to represent TEAM INDIA at the international level, turning his dream of wearing the Indian jersey into reality.\n\n" +
+            "“The journey started in 2021. The dream is to represent India. The hard work continues.”"
+    });
+
+
     // ======================================
     // DESIGN AND STYLING
     // ======================================
@@ -743,6 +767,11 @@
             margin: 0 0 18px;
         }
 
+        .premium-multiline {
+            white-space: pre-line;
+            overflow-wrap: anywhere;
+        }
+
         .premium-content-text {
             font-size: 15px;
             line-height: 1.78;
@@ -1256,7 +1285,7 @@
 
                         <p>
 
-                            ${athlete.confirmed
+                            ${athlete.confirmed && athlete.sport
 
                                 ? safe(athlete.sport)
 
@@ -1623,7 +1652,7 @@
 
                             <h3>AMBITIONS.</h3>
 
-                            <p>${field(
+                            <p class="premium-multiline">${field(
                                 athlete,
                                 athlete.longTermGoals,
                                 "Personal ambitions will be revealed here."
@@ -1669,7 +1698,7 @@
 
                         <h3>MY ACHIEVEMENTS.</h3>
 
-                        <p>${field(
+                        <p class="premium-multiline">${field(
                             athlete,
                             athlete.achievements,
                             "Sporting achievements, personal bests and meaningful milestones will be shared here."
@@ -1713,7 +1742,7 @@
 
                             <h3>SHORT-TERM GOALS.</h3>
 
-                            <p>${field(
+                            <p class="premium-multiline">${field(
                                 athlete,
                                 athlete.shortTermGoals,
                                 "Upcoming targets and immediate sporting ambitions."
@@ -1731,7 +1760,7 @@
 
                             <h3>LONG-TERM GOALS.</h3>
 
-                            <p>${field(
+                            <p class="premium-multiline">${field(
                                 athlete,
                                 athlete.longTermGoals,
                                 "Long-term dreams and future sporting aspirations."

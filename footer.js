@@ -646,6 +646,16 @@
                 <div>
 
                     <strong class="bf-heading">
+                        CONNECT WITH US
+                    </strong>
+
+                    <p class="bf-small" id="bf-contact" style="margin: 0 0 18px;"></p>
+
+                </div>
+
+                <div>
+
+                    <strong class="bf-heading">
                         FOLLOW THE MOVEMENT
                     </strong>
 
@@ -653,16 +663,6 @@
                         id="bf-socials">
                     </div>
 
-
-                </div>
-
-                <div>
-
-                    <strong class="bf-heading">
-                        CONNECT WITH US
-                    </strong>
-
-                    <p class="bf-small" id="bf-contact" style="margin: 0 0 18px;"></p>
 
                 </div>
 

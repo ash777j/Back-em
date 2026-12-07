@@ -220,6 +220,72 @@ header.is-scrolled {
     transition: opacity 0.25s ease;
 }
 
+/* Top logo: upright (not italic) on desktop and mobile */
+body header nav.new-nav .logo {
+    font-style: normal !important;
+}
+
+/* Hero wordmark -> header logo (see script.js).
+   The real header logo and the hero <h1> stay in the layout but are invisible;
+   a fixed clone (.fly-logo) travels between them. */
+.js-logo-fly .new-nav .logo {
+    opacity: 0;
+    pointer-events: none;
+}
+
+.js-logo-fly header.logo-in .new-nav .logo {
+    pointer-events: auto;      /* clickable once the clone has landed on it */
+}
+
+.js-logo-fly .hero h1 {
+    opacity: 0 !important;
+    animation: none !important;
+}
+
+.fly-logo {
+    position: fixed;
+    left: 0;
+    top: 0;
+    z-index: 101;              /* above the sticky header (100) */
+    pointer-events: none;
+    will-change: transform;
+}
+
+.fly-enter {
+    display: grid;
+    place-items: center;
+    animation: heroLogoEnter 2.5s var(--ease-out) both;
+}
+
+.fly-enter > span {
+    grid-area: 1 / 1;
+    display: block;
+    white-space: nowrap;
+    user-select: none;
+    transform-origin: 50% 50%;
+    will-change: transform, opacity;
+}
+
+.fly-a {
+    color: #FFFFFF;
+    background: linear-gradient(180deg, #FFFFFF 15%, rgba(255, 255, 255, 0.9) 40%, rgba(255, 255, 255, 0.3) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.fly-b {
+    color: var(--ink, #0B0D12);
+    font-style: normal;
+    opacity: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .fly-enter {
+        animation: none;
+    }
+}
+
 .new-nav .logo:hover {
     opacity: 0.75;
 }
@@ -279,9 +345,9 @@ header.is-scrolled {
 ===================================================== */
 
 .hero-shell {
-    padding: 12px 16px 20px;
-    max-width: 1480px;
-    margin: 0 auto;
+    padding: 0;                /* blue section fills the full width */
+    max-width: none;
+    margin: 0;
 }
 
 .hero {
@@ -289,7 +355,7 @@ header.is-scrolled {
     min-height: 620px;
     height: 82vh;
     max-height: 860px;
-    border-radius: var(--radius-xl, 30px);
+    border-radius: 0;          /* edge to edge, square corners */
     overflow: hidden;
     background:
         radial-gradient(circle at 72% 28%, rgba(45, 118, 255, 0.75) 0%, transparent 48%),
@@ -312,20 +378,30 @@ header.is-scrolled {
 }
 
 .hero h1 {
-    font-size: clamp(72px, 17vw, 250px);
-    font-weight: 800 !important;
-    font-style: italic !important;
-    letter-spacing: -0.06em !important;
-    line-height: 0.92;
+    z-index: 1;
+    will-change: transform;
+    /* Big editorial wordmark: upright, light, centred in the blue section,
+       white fading down into the blue (same look on desktop and mobile) */
+    width: 100%;
     margin: 0;
-    color: rgba(255, 255, 255, 0.94);
+    text-align: center;
+    font-size: clamp(72px, 12vw, 190px);   /* medium size on desktop */
+    font-weight: 400 !important;
+    font-style: normal !important;
+    letter-spacing: -0.045em !important;
+    line-height: 1;
     white-space: nowrap;
     user-select: none;
-    z-index: 1;
-    animation: heroLogoEnter 0.9s var(--ease-out) both;
+    color: #FFFFFF;            /* fallback if gradient text is unsupported */
+    background: linear-gradient(180deg, #FFFFFF 15%, rgba(255, 255, 255, 0.9) 40%, rgba(255, 255, 255, 0.3) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: heroLogoEnter 2.5s var(--ease-out) both;
 }
 
 .hero .hero-athlete {
+    display: none;             /* no athlete image: just the BACK'EM wordmark */
     position: absolute;
     bottom: 0;
     height: 92%;
@@ -338,6 +414,7 @@ header.is-scrolled {
 }
 
 .hero-meta-row {
+    display: none;
     position: absolute;
     top: 46%;
     left: 0;
@@ -388,8 +465,10 @@ header.is-scrolled {
 
 .hero .actions {
     position: absolute;
-    bottom: 7%;
-    left: 4.5%;
+    bottom: 5%;
+    left: 5%;
+    right: 5%;
+    justify-content: center;
     z-index: 4;
     display: flex;
     flex-wrap: wrap;
@@ -427,7 +506,8 @@ header.is-scrolled {
 
 .hero-tagline {
     position: absolute;
-    bottom: 8%;
+    bottom: 7%;
+    width: 90%;
     left: 50%;
     transform: translateX(-50%);
     z-index: 4;
@@ -449,6 +529,7 @@ header.is-scrolled {
 
 /* Floating Glass Stat Card (Reference bottom-right card) */
 .hero-stat-card {
+    display: none;
     position: absolute;
     bottom: 6%;
     right: 3.5%;
@@ -925,54 +1006,17 @@ header.is-scrolled {
         display: none;
     }
 
+    /* Phones: wordmark spans the blue section */
+    .hero h1 {
+        font-size: 22vw;
+    }
+
     .hero {
         min-height: 580px;
         height: 80vh;              /* fallback */
         height: 80svh;             /* stable height: ignores the address bar */
         max-height: 760px;
         border-radius: 0;          /* square corners on mobile */
-    }
-
-    /* Phones: no athlete image, just the BACK'EM wordmark */
-    .hero .hero-athlete {
-        display: none;
-    }
-
-    .hero h1 {
-        z-index: 1;                
-        will-change: transform;
-        /* Big editorial wordmark: upright, light, edge to edge, centred in
-           the blue section, white fading down into the blue */
-        width: 100%;
-        text-align: center;
-        font-size: 22vw;
-        font-weight: 400 !important;
-        font-style: normal !important;
-        letter-spacing: -0.045em !important;
-        line-height: 1;
-        color: #FFFFFF;            /* fallback if gradient text is unsupported */
-        background: linear-gradient(180deg, #FFFFFF 15%, rgba(255, 255, 255, 0.9) 40%, rgba(255, 255, 255, 0.3) 100%);
-        -webkit-background-clip: text;
-        background-clip: text;
-        -webkit-text-fill-color: transparent;
-        animation-duration: 2.5s;  /* slower entrance on phones (desktop: 0.9s) */
-    }
-
-    .hero-meta-row,
-    .hero-stat-card {
-        display: none;
-    }
-
-    .hero-tagline {
-        bottom: 7%;
-        width: 90%;
-    }
-
-    .hero .actions {
-        left: 5%;
-        right: 5%;
-        bottom: 5%;
-        justify-content: center;
     }
 
     .photo-navigation {
@@ -988,23 +1032,10 @@ header.is-scrolled {
     }
 }
 
-/* Phones: let the athlete fill the hero frame (bleeds slightly past the sides) */
 @media (max-width: 600px) {
     .hero {
         min-height: 560px;
         height: 78vh;
-    }
-
-    .hero .hero-athlete {
-        justify-self: start;
-        left: -25%;
-        width: 150%;
-        max-width: none;
-        height: auto;
-        max-height: 80%;
-        bottom: 16%;
-        object-fit: contain;
-        object-position: center bottom;
     }
 
     .hero-tagline {
