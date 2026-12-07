@@ -1696,6 +1696,7 @@
                     scrollTrigger: { trigger: heroEl, start: "top top", end: "bottom top", scrub: SCRUB(0.5) }
                 });
             }
+
             if (heroCard) {
                 gsap.to(heroCard, {
                     y: -36,

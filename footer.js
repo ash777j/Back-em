@@ -274,6 +274,47 @@
                 font-size: 10px;
             }
 
+            #bf-contact {
+                margin-bottom: 0 !important;
+                word-break: break-word;
+            }
+
+            /* Phones: drop "Explore"; Policies & Terms, Follow the movement and
+               Connect with us share a single row */
+            .bf-grid {
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+                gap: 30px 12px;
+            }
+
+            .bf-grid > div:first-child {
+                display: none;
+            }
+
+            .bf-grid .bf-heading {
+                font-size: 9px;
+                letter-spacing: .5px;
+                margin-bottom: 16px;
+            }
+
+            .bf-grid .bf-socials {
+                gap: 6px;
+            }
+
+            .bf-grid .bf-social {
+                width: 36px;
+                height: 36px;
+            }
+
+            .bf-grid .bf-social svg {
+                width: 17px;
+                height: 17px;
+            }
+
+            #bf-contact {
+                font-size: 11px;
+                overflow-wrap: anywhere;
+            }
+
             .bf-tagline {
                 font-size: 8px;
                 letter-spacing: .5px;
@@ -622,14 +663,6 @@
                     </strong>
 
                     <p class="bf-small" id="bf-contact" style="margin: 0 0 18px;"></p>
-
-                    <a href="#join" class="bf-join">
-
-                        BECOME A BACK’EM ATHLETE
-
-                        <span>↗</span>
-
-                    </a>
 
                 </div>
 
