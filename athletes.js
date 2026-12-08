@@ -37,7 +37,7 @@
     Object.assign(athletes[0], {
         confirmed: true,
         name: "GIRI",
-        image: "giri-athlete.jpeg",
+        image: "giri2.png",
         sport: "Cricket",
         city: "Srikakulam",
         state: "Andhra Pradesh",
