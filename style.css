@@ -419,7 +419,7 @@ body header nav.new-nav .logo {
     top: 46%;
     left: 0;
     right: 0;
-    transform: translateY(20px);
+    transform: translateY(-50%);
     display: flex;
     justify-content: space-between;
     padding: 0 4.5%;
