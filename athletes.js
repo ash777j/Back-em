@@ -37,12 +37,12 @@
     Object.assign(athletes[0], {
         confirmed: true,
         name: "GIRI",
-        image: "giri2.png",
+        image: "giri-athlete.png",imagePosition : "center 35%",
         sport: "Cricket",
         city: "Srikakulam",
         state: "Andhra Pradesh",
         story:
-            "Giri is a passionate cricketer from Srikakulam, Andhra Pradesh, who has been pursuing his cricketing journey since 2021. With dedication, discipline, and a strong passion for the game, he has worked towards improving his skills and taking his cricket career to the next level.\n\n" +
+            "Giri from Srikakulam, Andhra Pradesh, who has been pursuing his cricketing journey since 2021. With dedication, discipline, and a strong passion for the game, he has worked towards improving his skills and taking his cricket career to the next level.\n\n" +
             "Throughout his journey, he has travelled across various cricket camps in Hyderabad and Andhra Pradesh, gaining valuable training experience, exposure, and opportunities to develop as a cricketer.",
         achievements:
             "• Represented at the Under-23 cricket level.\n" +
@@ -54,6 +54,84 @@
         longTermGoals:
             "Giri’s ultimate dream is to represent TEAM INDIA at the international level, turning his dream of wearing the Indian jersey into reality.\n\n" +
             "“The journey started in 2021. The dream is to represent India. The hard work continues.”"
+    });
+
+    // Athlete 02 — Sidarth Saikumar (add image: "file-name.jpg" when the photo is ready)
+    Object.assign(athletes[1], {
+        confirmed: true,
+        name: "SIDARTH SAIKUMAR",
+        image:"sidart-athlete.png",
+        sport: "Badminton",
+        city: "Chennai",
+        state: "Tamil Nadu",
+        story:
+            "Sidarth Saikumar, from Chennai, has been playing badminton for five years. His journey began in the summer after 12th grade, when he fell in love with the sport playing in his backyard. A former cricketer, he found that badminton gave him a more individual feeling, and that same summer he started professional training to become a better player.\n\n" +
+            "Today he works in Bangalore and trains under Anshuman Hazarika Badminton Academy, competing in state and All India ranking tournaments. Earlier, he trained at Udbhav Badminton Academy, travelling 15 km each morning for 5 AM sessions for about a year and a half.",
+        achievements:
+            "• Tamil Nadu State Rank 35 in badminton.\n" +
+            "• Defeated a seeded player in a Tamil Nadu state ranking tournament.\n" +
+            "• 2-time All India Corporate winner (organised by Shuttleboi).\n" +
+            "• College Zonals winner, 2023, representing CEG, Anna University at the Inter Zonals.\n" +
+            "• Chennai District semifinalist, 2022.\n" +
+            "• Many local tournament wins and podium finishes.",
+        shortTermGoals:
+            "To reach the main draw at State and National tournaments in 2027.",
+        longTermGoals:
+            "To play at the international level and keep climbing higher, with the Olympics as the ultimate goal.",
+        beyondSport:
+            "Sidarth’s biggest challenge was balancing badminton with an engineering degree, and later with a full-time job in a new city, Bangalore. He has always trusted his own mind over others’ opinions, and extreme discipline and dedication helped him overcome it.\n\n" +
+            "For him, being an athlete means discipline, dedication and a never-give-up attitude: “You are going to have a lot of downs, and how you deal with those losses defines you as a person.”"
+    });
+
+    // Athlete 03 — Saket Kumar (add image: "file-name.jpg" when the photo is ready)
+    Object.assign(athletes[2], {
+        confirmed: true,
+        name: "SAKET KUMAR",
+        image:"Saket-athlete.webp",imagePosition: "center top",
+        sport: "Volleyball",
+        city: "Bhagalpur",
+        state: "Bihar",
+        story:
+            "Saket Kumar, from Bhagalpur, Bihar, has been playing volleyball since 2019. His father, a well-known volleyball player in India, introduced him to the game, and he has been hooked ever since.\n\n" +
+            "He dreamed of being an attacker, but on his father’s advice, because of his height, he switched to libero, the player who leads the team and keeps teammates motivated. Building confidence in the new role was his biggest challenge, and his father and brothers backed him through the tough days. He has since represented Bihar four times.",
+        achievements:
+            "• Represented Bihar at the Khelo India Youth Games, where the top 8 teams in India compete.\n" +
+            "• Represented Bihar at 3 Nationals.\n" +
+            "• Represented Bihar 4 times in total.\n" +
+            "• Represented his club, academy and district many times.",
+        shortTermGoals:
+            "To represent his university at the All India University Games and win a medal.",
+        longTermGoals:
+            "To build his athletic career, represent India, and help take the national team among the top volleyball teams.",
+        beyondSport:
+            "Saket’s biggest challenge was building the confidence to play libero when he had wanted to be an attacker. The support of his father and brothers carried him through his lowest days.\n\n" +
+            "For him, being an athlete means being consistent, staying loyal to yourself, never skipping practice and pushing your limits every day: “It’s not only about securing medals, it’s about being better than yesterday.”"
+    });
+     // Athlete 04 — Yashwanth (add image: "file-name.jpg" when the photo is ready)
+    Object.assign(athletes[3], {
+        confirmed: true,
+        name: "Yashwanth",
+        image:"yashwanth-athlete.png",
+        sport: "Body Building",
+        city: "Hyderabad",
+        state: "Telangana",
+        story:
+    "Peddakuruva Yashwanth Kumar, from Hyderabad, began his bodybuilding journey in 2024 after deciding to take control of his health. Having reached around 100–105 kg during the lockdown, his initial goal was simply to lose weight and get fit. But as he started training, he developed a passion for weightlifting, building muscle, and bodybuilding. What started as a weight-loss journey gradually turned into a passion and ambition.\n\n" +
+    "His biggest challenge was maintaining consistency and discipline, especially when he had limited knowledge about fitness and training. Through patience, continuous learning, and dedication, he overcame these challenges. One of his most unforgettable moments was seeing his transformation from 100–105 kg to around 80 kg, realizing what he could achieve through hard work and determination.",
+
+achievements:
+    "• Transformed his body from approximately 100–105 kg to 80 kg through dedication, training, and consistency.\n" +
+    "• Participated in university-level bodybuilding competitions, marking an important step in his competitive sporting journey.",
+
+shortTermGoals:
+    "To improve his physique, increase strength, maintain consistency in training and nutrition, expand his knowledge of bodybuilding, and prepare for his first bodybuilding competitions.",
+
+longTermGoals:
+    "To become a successful competitive bodybuilder and help other athletes achieve their fitness goals. He dreams of guiding and training others in fitness, nutrition, and bodybuilding, using his own experience to inspire people to transform their lives.",
+
+beyondSport:
+    "Yashwanth’s journey began with a personal struggle to improve his health, but it eventually became a lifestyle driven by discipline and ambition. His transformation taught him that meaningful progress takes patience, consistency, and dedication.\n\n" +
+    "For him, being an athlete means more than building a strong physique. It means continuously learning, overcoming challenges, pushing beyond personal limits, and inspiring others through his journey. He believes being an athlete is a lifestyle, not just a sport."
     });
 
 
@@ -1222,7 +1300,8 @@
                         return `
 
                             <img src="${safe(url.href)}"
-                                 alt="${safe(athleteName(athlete))}">
+                            alt="${safe(athleteName(athlete))}"
+                            style="object-position: ${safe(athlete.imagePosition || "center")};">
 
                         `;
 
@@ -1634,7 +1713,7 @@
 
                             <h3>BEYOND SPORT.</h3>
 
-                            <p>${field(
+                            <p class="premium-multiline">${field(
                                 athlete,
                                 athlete.beyondSport,
                                 "Discover the person beyond the performance."
