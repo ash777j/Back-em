@@ -33,7 +33,7 @@
     );
 
 
-    // Athlete 01 — photo added (fill in name, sport, city etc. when ready)
+    // Athlete 01 — giri (fill in name, sport, city etc. when ready)
     Object.assign(athletes[0], {
         confirmed: true,
         name: "GIRI",
@@ -132,6 +132,63 @@ longTermGoals:
 beyondSport:
     "Yashwanth’s journey began with a personal struggle to improve his health, but it eventually became a lifestyle driven by discipline and ambition. His transformation taught him that meaningful progress takes patience, consistency, and dedication.\n\n" +
     "For him, being an athlete means more than building a strong physique. It means continuously learning, overcoming challenges, pushing beyond personal limits, and inspiring others through his journey. He believes being an athlete is a lifestyle, not just a sport."
+    });
+    // Athlete 05 — Aniketh (add image: "file-name.jpg" when the photo is ready)
+    Object.assign(athletes[4], {
+        confirmed: true,
+        name: "Aniketh",
+        image:"aniketh-athlete.jpeg",
+        sport: "Badminton",
+        city: "Hyderabad",
+        state: "Telangana",
+        story:
+    "Aniketh Reddy Kura, from Hyderabad, has been playing badminton for 14 years. His journey began with casual games in his backyard with his cousins, where he developed a love for the sport. Encouraged by his brother to pursue badminton professionally, he decided to take the game seriously and follow his passion.\n\n" +
+    "One of the biggest challenges in his journey was overcoming a series of five to six major injuries and undergoing surgery, which kept him away from badminton for six consecutive years. Getting back to the court was a difficult journey, but his love for the game and determination to return kept him going. In 2025, he secured a medal at the Telangana State Championship, marking his first tournament after the six-year break. Remarkably, it was held at the same venue where he had suffered his first injury in 2019. Returning to that very place and winning a medal made the moment especially meaningful, bringing his journey full circle.",
+
+        achievements:
+    "• Ranked India No. 7 in Under-19 Mixed Doubles.\n" +
+    "• Reached the quarterfinals of the Junior National Championship.\n" +
+    "• Won a bronze medal at the Senior Telangana State Championship.\n" +
+    "• Won a bronze medal at the South Zone Championship.\n" +
+    "• Represented at district, state, national, and international levels, participating in approximately nine international tournaments across South America, Europe, and Australia in 2026.",
+
+       shortTermGoals:
+    "To break into the world's top 200 in Men's Singles, improving from his current world ranking of approximately 450.",
+
+        longTermGoals:
+    "To represent India at the highest level and establish himself as a successful international badminton player.",
+
+        beyondSport:
+    "Aniketh's journey has taught him the importance of resilience, patience, and mental strength. After spending six years away from the sport due to injuries, returning to competitive badminton became one of the most defining parts of his life. His determination to get back on court reflects his deep love for the game.\n\n" +
+    "Today, being an athlete has become a lifestyle for him. Gym workouts, regular practice sessions, maintaining gut and mental health, and following a proper sleep cycle are all part of his everyday routine. These habits have become so important that a day without them feels incomplete."
+    });
+    // Athlete 06 — Rakshith (add image: "file-name.jpg" when the photo is ready)
+    Object.assign(athletes[5], {
+        confirmed: true,
+        name: "Rakshith",
+        image:"rakshith-athlete.jpeg",imagePosition:"center 75%",
+        sport: "Athletics",
+        city: "Sirsi",
+        state: "Karnataka",
+        story:
+    "Rakshith Ravindra, from Sirsi, Karnataka, has been pursuing athletics for the past seven years. His journey began when he accompanied his father on morning walks to the local stadium, where he would watch schoolchildren practising athletics. One day, he was invited to join them for a run, and that simple experience introduced him to the sport.\n\n" +
+    "He initially started with sprinting and high jump, eventually reaching the state level in high jump. Later, his coach introduced him to the 400m, and he gradually discovered his passion for the 400m hurdles. However, injuries and surgery became some of the biggest challenges in his journey, forcing him to spend time away from the track and miss competitions. Despite these setbacks, he continues to work towards his comeback, learning to trust the rehabilitation process and take things one step at a time.\n\n" +
+    "One of his most memorable moments was winning his first Senior National medal, a bronze at the Open National Championships. More than happiness, it brought him a sense of relief, making years of hard work, sacrifices, and perseverance feel worthwhile.",
+
+       achievements:
+    "• Won two medals at the Junior National Athletics Championships.\n" +
+    "• Won a bronze medal at the Senior Open National Championships 2025 in the 400m hurdles.\n" +
+    "• Represented Karnataka at junior and senior national-level athletics competitions.",
+
+       shortTermGoals:
+    "To work towards qualifying for the LA 2028 Olympics in the 400m hurdles and give his best while representing India on the international stage.",
+
+       longTermGoals:
+    "To represent India at the highest level of international athletics, win medals for the country, and make his parents and India proud.",
+
+       beyondSport:
+    "Rakshith's journey has been shaped by discipline, sacrifices, injuries, and the determination to keep moving forward. Being away from the track while watching competitions pass by was mentally challenging, but those experiences taught him patience, resilience, and the importance of trusting the recovery process.\n\n" +
+    "For him, being an athlete means more than winning medals. It is about overcoming failures, making sacrifices, staying disciplined, and constantly proving himself. Above everything, it is a journey to make the little boy from Sirsi proud."
     });
 
 
