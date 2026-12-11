@@ -210,7 +210,7 @@ beyondSport:
         "• Representing India internationally since 2019 and a consistent member of the national team since 2021.",
 
         shortTermGoals:
-        "To finish on the podium at the 2027 World University Games and World Championships, and win gold at the 2027 National Games while retaining her national champion title.",
+        "To participate and finish on the podium at the 2027 World Championships, represent again in national games Games along with top podium finish, and successfully defend her national champion title.",
 
         longTermGoals:
         "To break India's Olympic barrier in Taekwondo by becoming the first Indian athlete to participate in the sport at the Olympics and win an Olympic medal, creating history for the country.",
