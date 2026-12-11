@@ -34,7 +34,7 @@
 
 
     // Athlete 01 — giri (fill in name, sport, city etc. when ready)
-    Object.assign(athletes[0], {
+    Object.assign(athletes[6], {
         confirmed: true,
         name: "GIRI",
         image: "giri-athlete.png",imagePosition: "center 35%",
@@ -57,7 +57,7 @@
     });
 
     // Athlete 02 — Sidarth Saikumar (add image: "file-name.jpg" when the photo is ready)
-    Object.assign(athletes[1], {
+    Object.assign(athletes[3], {
         confirmed: true,
         name: "SIDARTH SAIKUMAR",
         image:"sidart-athlete.png",
@@ -84,7 +84,7 @@
     });
 
     // Athlete 03 — Saket Kumar (add image: "file-name.jpg" when the photo is ready)
-    Object.assign(athletes[2], {
+    Object.assign(athletes[1], {
         confirmed: true,
         name: "SAKET KUMAR",
         image:"Saket-athlete.webp",imagePosition: "center top",
@@ -108,7 +108,7 @@
             "For him, being an athlete means being consistent, staying loyal to yourself, never skipping practice and pushing your limits every day: “It’s not only about securing medals, it’s about being better than yesterday.”"
     });
      // Athlete 04 — Yashwanth (add image: "file-name.jpg" when the photo is ready)
-    Object.assign(athletes[3], {
+    Object.assign(athletes[5], {
         confirmed: true,
         name: "Yashwanth",
         image:"yashwanth-athlete.png",
@@ -134,7 +134,7 @@ beyondSport:
     "For him, being an athlete means more than building a strong physique. It means continuously learning, overcoming challenges, pushing beyond personal limits, and inspiring others through his journey. He believes being an athlete is a lifestyle, not just a sport."
     });
     // Athlete 05 — Aniketh (add image: "file-name.jpg" when the photo is ready)
-    Object.assign(athletes[4], {
+    Object.assign(athletes[0], {
         confirmed: true,
         name: "Aniketh",
         image:"aniketh-athlete.jpeg",
@@ -163,7 +163,7 @@ beyondSport:
     "Today, being an athlete has become a lifestyle for him. Gym workouts, regular practice sessions, maintaining gut and mental health, and following a proper sleep cycle are all part of his everyday routine. These habits have become so important that a day without them feels incomplete."
     });
     // Athlete 06 — Rakshith (add image: "file-name.jpg" when the photo is ready)
-    Object.assign(athletes[5], {
+    Object.assign(athletes[2], {
         confirmed: true,
         name: "Rakshith",
         image:"rakshith-athlete.jpeg",imagePosition:"center 75%",
@@ -190,6 +190,36 @@ beyondSport:
     "Rakshith's journey has been shaped by discipline, sacrifices, injuries, and the determination to keep moving forward. Being away from the track while watching competitions pass by was mentally challenging, but those experiences taught him patience, resilience, and the importance of trusting the recovery process.\n\n" +
     "For him, being an athlete means more than winning medals. It is about overcoming failures, making sacrifices, staying disciplined, and constantly proving himself. Above everything, it is a journey to make the little boy from Sirsi proud."
     });
+    // Athlete 07 — Twisha (add image: "file-name.jpg" when the photo is ready)
+    Object.assign(athletes[4], {
+        confirmed: true,
+        name: "Twisha",
+        image:"twisha-athlete.jpeg",imagePosition:"center 65%",
+        sport: "Taekwondo",
+        city: "Surat",
+        state: "Gujarat",
+        story:
+        "Twisha Kakadiya, from Surat, Gujarat, began her Taekwondo journey in 2012 when her father encouraged her to take up the sport during a school extracurricular activity. His intention was to teach her self-defence and help her develop confidence. Over the next few years, what started as an activity gradually became a passion, and she decided to pursue Taekwondo professionally.\n\n" +
+        "After winning several national medals, she earned the opportunity to represent India internationally. Coming from a middle-class family, financial challenges made it difficult to continue competing, but her coach supported her by helping arrange sponsorships and funding. One of the biggest turning points in her journey was winning a bronze medal at the 10th Asian Junior Taekwondo Championship, becoming the first athlete from Gujarat to win an official international Taekwondo medal. That achievement made her realise her potential and motivated her to aim even higher.",
+
+         achievements:
+        "• Won bronze at the 10th Asian Junior Taekwondo Championship in 2019, becoming the first athlete from Gujarat to win an official international Taekwondo medal.\n" +
+        "• Two-time National Games gold medalist (2023 and 2025) and eight-time National Champion.\n" +
+        "• Represented India at the Baku 2023 World Taekwondo Championships, Wuxi 2025 World Taekwondo Championships, FISU 2025 Summer World University Games, Nairobi 2025 Under-21 World Taekwondo Championships, and 27th Asian Taekwondo Championships 2025.\n" +
+        "• Currently ranked All India No. 1 and World No. 36.\n" +
+        "• Representing India internationally since 2019 and a consistent member of the national team since 2021.",
+
+        shortTermGoals:
+        "To finish on the podium at the 2027 World University Games and World Championships, and win gold at the 2027 National Games while retaining her national champion title.",
+
+        longTermGoals:
+        "To break India's Olympic barrier in Taekwondo by becoming the first Indian athlete to participate in the sport at the Olympics and win an Olympic medal, creating history for the country.",
+
+       beyondSport:
+        "Twisha believes being an athlete goes beyond winning medals. It is about inspiring the next generation, creating opportunities for young athletes, and showing them that meaningful achievements are possible through dedication and hard work. Representing India has given her a sense of pride that is completely different from competing at the school or district level.\n\n" +
+        "She also wants to challenge the mindset that students must choose between sports and education. Through her journey, she hopes to encourage young athletes to pursue both academics and sports, proving that neither has to come at the expense of the other."
+    });
+    
 
 
     // ======================================
